@@ -1,0 +1,11 @@
+name: SchedulerInfo
+version: '0.0.0'
+main: simplexity.schedulerInfo.SchedulerInfo
+api-version: '1.21'
+authors: [ Rhythmic ]
+commands:
+  tasks:
+    permission: tasks.list
+permissions:
+  tasks.list:
+    default: OP
